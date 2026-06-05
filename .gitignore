@@ -1,0 +1,12 @@
+creditcard.csv
+fraud_model.pkl
+scaler.pkl
+
+__pycache__/
+.ipynb_checkpoints/
+
+*.pyc
+*.pyo
+*.pyd
+
+.env
