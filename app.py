@@ -11,7 +11,7 @@ import plotly.graph_objects as go
 # ===============================
 
 st.set_page_config(
-    page_title="Enterprise Fraud Detection",
+    page_title="credit card  Fraud Detection",
     page_icon="🛡️",
     layout="wide"
 )
@@ -32,7 +32,7 @@ model = joblib.load("fraud_model.pkl")
 # SIDEBAR
 # ===============================
 
-st.sidebar.title("🛡️ Fraud Platform")
+st.sidebar.title("🛡️ Credit Card Fraud Platform")
 
 page = st.sidebar.radio(
     "Navigation",
@@ -49,7 +49,7 @@ page = st.sidebar.radio(
 
 if page == "Dashboard":
 
-    st.title("🛡️ Enterprise Fraud Detection Dashboard")
+    st.title("🛡️ Credit Card Fraud Detection Dashboard")
 
     total_transactions = len(df)
     fraud_count = int(df["Class"].sum())
@@ -145,7 +145,7 @@ if page == "Dashboard":
 
 elif page == "Analytics":
 
-    st.title("📊 Fraud Analytics Center")
+    st.title("📊 Credit Card Fraud Analytics Center")
 
     col1, col2 = st.columns(2)
 
@@ -240,7 +240,7 @@ elif page == "Analytics":
 
 else:
 
-    st.title("🤖 AI Fraud Prediction Center")
+    st.title("🤖 AI Credit Card Fraud Prediction Center")
 
     st.info(
         "Analyze random transactions from dataset"
@@ -334,5 +334,5 @@ else:
 st.markdown("---")
 
 st.caption(
-    "Enterprise Fraud Detection & Risk Analytics Platform"
+    "Credit Card Fraud Detection & Risk Analytics Platform"
 )
